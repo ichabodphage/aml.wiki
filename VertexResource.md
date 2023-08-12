@@ -7,3 +7,8 @@ the order of the data also determines the atribute location within shaders.
 1. all dataTypes must contain no private members or pointers
 2. they must only contain float values
 3. the datatypes must be indicative of the amount of values within said atribute (ie a single float will be indicative of one value while a struct holding 2 floats will atribute to 2 values)
+
+# private members
+todo
+# public members
+todo
